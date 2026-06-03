@@ -1,6 +1,10 @@
 # Dependencies
 node_modules/
 
+# Config secrets (MongoDB URI, JWT secret, API keys)
+config/
+Config/
+
 # Environment variables
 .env
 .env.local
