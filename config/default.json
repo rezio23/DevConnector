@@ -1,6 +1,0 @@
-{
-    "mongoURI": "mongodb+srv://vichheansombath_db_user:gT550Wtg5ZNpxZMh@devcons.5ypybxz.mongodb.net/?retryWrites=true&w=majority",
-    "jwtSecret": "mySecretToken",
-    "githubClientId": "Ov23liQziRCALMYoJtjw",
-    "githubSecret": 
-}

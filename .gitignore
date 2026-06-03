@@ -2,8 +2,7 @@
 node_modules/
 
 # Config secrets (MongoDB URI, JWT secret, API keys)
-config/
-Config/
+config/default.json
 
 # Environment variables
 .env
